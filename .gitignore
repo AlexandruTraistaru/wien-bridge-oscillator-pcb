@@ -1,0 +1,40 @@
+# === Whitelist: urmareste DOAR proiectul curat (Etapa 1 + Etapa 2) ===
+/*
+!.gitignore
+!P1_2026_432E_Traistaru_Alexandru-Aurelian_OW_N25_LTspice/
+!Layout Proiect OW/
+!P1_2026_432E_Traistaru_Alexandru-Aurelian_OW_N25_KiCad/
+!PCB_Manufacturing_Table.docx
+
+# === Exclude temporare KiCad 10 / backup-uri / lock-uri ===
+*.lck
+~*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.bak
+*.bck
+*.000
+_autosave-*
+
+# === Exclude fisiere binare LTspice si arhive ===
+*.raw
+*.op.raw
+*.fft
+*.log
+*.dat
+*.net
+*.plt
+*.db
+*.zip
+*.rar
+*.7z
+
+# === Exclude fisiere temporare Microsoft Office si Windows ===
+~$*.docx
+~$*.xlsx
+~$*.xls
+~$*.pptx
+Thumbs.db
+desktop.ini
+.DS_Store
