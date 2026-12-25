@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "CEF2_Custom")(type "KiCad")(uri "${KIPRJMOD}/CEF2_Custom.pretty")(options "")(descr "Custom CEF2 project footprints"))
+)

@@ -7982,7 +7982,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8040,7 +8040,7 @@
 				)
 			)
 		)
-		(property "MPN" "ZL301-40P"
+		(property "MPN" "SMD Wire Pad (no connector)"
 			(at 393.7 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8051,7 +8051,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "NINIGI"
+		(property "Manufacturer" "-"
 			(at 393.7 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8466,7 +8466,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8524,7 +8524,7 @@
 				)
 			)
 		)
-		(property "MPN" "ZL301-40P"
+		(property "MPN" "SMD Wire Pad (no connector)"
 			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8535,7 +8535,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "NINIGI"
+		(property "Manufacturer" "-"
 			(at 30.48 63.5 0)
 			(hide yes)
 			(show_name no)

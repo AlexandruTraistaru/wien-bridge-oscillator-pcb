@@ -1,12 +1,12 @@
 G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*
-G04 #@! TF.CreationDate,2026-12-08T23:20:07+02:00*
+G04 #@! TF.CreationDate,2026-12-12T21:39:35+02:00*
 G04 #@! TF.ProjectId,Layout Proiect OW,4c61796f-7574-4205-9072-6f6965637420,rev?*
 G04 #@! TF.SameCoordinates,Original*
 G04 #@! TF.FileFunction,Paste,Top*
 G04 #@! TF.FilePolarity,Positive*
 %FSLAX25Y25*%
 G04 Gerber Fmt 2.5, Leading zero omitted, Abs format (unit inch)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-08 23:20:07*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-12 21:39:35*
 %MOIN*%
 %LPD*%
 G01*
@@ -1970,10 +1970,10 @@ X87987Y115768I0J-886D01*
 G01*
 G37*
 D13*
-X16535Y110630D03*
-X16535Y100394D03*
-X16535Y90157D03*
-X16535Y79921D03*
+X17399Y110735D03*
+X17399Y100499D03*
+X17399Y90263D03*
+X17399Y80027D03*
 G36*
 G01*
 X83460Y81161D02*
